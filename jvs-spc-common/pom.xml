@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>cn.bctools</groupId>
+        <artifactId>jvs-spc</artifactId>
+        <version>2.4</version>
+    </parent>
+
+    <artifactId>jvs-spc-common</artifactId>
+    <version>2.4</version>
+
+    <dependencies>
+
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-database</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-redis</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-rabbit</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-feign</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-web</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-dynamic-portal-starter</artifactId>
+            <version>2.4</version>
+        </dependency>
+
+        <!--文件上传服务（MinIO/OSS）-->
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-oss</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <!--权限管理-->
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-starter-permission</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+        <!--消息中心API-->
+        <dependency>
+            <groupId>cn.bctools</groupId>
+            <artifactId>jvs-system-api</artifactId>
+            <version>${jvs.version}</version>
+        </dependency>
+
+    </dependencies>
+</project>

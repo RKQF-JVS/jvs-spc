@@ -1,0 +1,28 @@
+server:
+  port: 30002
+version: @project.version@
+spring:
+  application:
+    name: jvs-spc
+  cloud:
+    nacos:
+      discovery:
+        server-addr: http://jvs-nacos:8848
+        group: jvs
+        namespace: jvs
+      config:
+        server-addr: ${spring.cloud.nacos.discovery.server-addr}
+        group: ${spring.cloud.nacos.discovery.group}
+        namespace: ${spring.cloud.nacos.discovery.namespace}
+      username: nacos
+      password: nacos
+  config:
+    import:
+      - optional:nacos:application.yml
+      - optional:nacos:${spring.application.name}.yml
+  main:
+    allow-bean-definition-overriding: true
+    allow-circular-references: true
+swagger:
+  title: "jvs 统计过程控制 ${project.version}"
+  description: "利用数理统计方法，对生产过程的各个阶段进行监控，从而达到保证产品质量、预防不合格品产生的目的"
