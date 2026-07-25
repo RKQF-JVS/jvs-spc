@@ -194,10 +194,10 @@ spring:
   cloud:
     nacos:
       config:
-        server-addr: cloud-nacos:8848
+        server-addr: jvs-nacos:8848
         namespace: jvs
       discovery:
-        server-addr: cloud-nacos:8848
+        server-addr: jvs-nacos:8848
         namespace: jvs
 ```
 
