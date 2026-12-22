@@ -292,7 +292,8 @@ docker run -d -p 8080:8080 --name jvs-spc jvs-spc-mgr:latest
 - 试用账号：微信扫码即可登陆，如需要账号密码试用，请二维码联系我们
 技术交流与商务支持
 
-<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/ceb2f510-c9ff-46e8-bbc7-8fd71e77764e" />
+<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/680ce861-7dd8-49ac-98ca-428e457bebba" />
+
 
 
 
